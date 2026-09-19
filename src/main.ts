@@ -81,7 +81,7 @@ document.querySelector("#app")!.innerHTML = `
     <div id="status" class="status" hidden></div>
     <p class="hint">
       Editor <strong>Base URL</strong>: <code id="hint-url">http://127.0.0.1:${DEFAULT_PORT}/v1</code>
-      — use any placeholder API key in the IDE. <a href="https://docs.1claw.xyz/docs/guides/ide-shroud-setup" target="_blank" rel="noopener">Docs</a>
+      — use any placeholder API key in the IDE. <a href="https://docs.1claw.co/docs/guides/ide-shroud-setup" target="_blank" rel="noopener">Docs</a>
     </p>
     <p class="hint tray-hint">
       Closing the window keeps the proxy running. Use the tray menu → <strong>Show Shroud Bridge</strong> or <strong>Quit Shroud Bridge</strong>.
