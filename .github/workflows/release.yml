@@ -43,7 +43,8 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
-          cache: npm
+          # No dependency cache: this job publishes release binaries, and a
+          # cache is something another workflow run could have written.
 
       - name: Linux — Tauri / WebKit dependencies
         if: matrix.label == 'linux'
